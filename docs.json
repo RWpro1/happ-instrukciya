@@ -2,53 +2,71 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Happ: неофициальная инструкция",
+  "description": "Неофициальная инструкция по приложению Happ на русском языке: где скачать для Windows, Android, iPhone и телевизора, как добавить подписку, настроить, обновить и что делать с ошибками. Готовит команда X Rocket VPN.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#4F46E5",
+    "light": "#A5B4FC",
+    "dark": "#4338CA"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
   },
+  "navigation": {
+    "languages": [
+      {
+        "language": "ru",
+        "default": true,
+        "groups": [
+          {
+            "group": "Начало",
+            "pages": [
+              "index",
+              "skachat-happ",
+              "oficialnyy-sayt-happ"
+            ]
+          },
+          {
+            "group": "Установка",
+            "pages": [
+              "happ-na-pk",
+              "happ-na-android",
+              "happ-na-iphone",
+              "happ-plus"
+            ]
+          },
+          {
+            "group": "Подписка",
+            "pages": [
+              "podpiska-happ",
+              "happ-besplatno"
+            ]
+          },
+          {
+            "group": "Настройка и ошибки",
+            "pages": [
+              "kak-nastroit-happ",
+              "oshibki-happ",
+              "obnovit-happ"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Бот в Telegram",
+        "href": "https://t.me/X_Rocket_VPN_bot?start=ref-b-2"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Пробные сутки",
+      "href": "https://xrocket.my/?utm_source=happ-mintlify&utm_medium=nav&utm_campaign=knopka"
     }
   },
   "contextual": {
@@ -57,17 +75,47 @@
       "view",
       "chatgpt",
       "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "perplexity"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+  "seo": {
+    "metatags": {
+      "og:site_name": "Happ: неофициальная инструкция",
+      "og:locale": "ru_RU",
+      "language": "ru"
     }
+  },
+  "search": {
+    "prompt": "Поиск по инструкции"
+  },
+  "footer": {
+    "links": [
+      {
+        "header": "X Rocket VPN",
+        "items": [
+          {
+            "label": "Сайт xrocket.my",
+            "href": "https://xrocket.my/?utm_source=happ-mintlify&utm_medium=footer&utm_campaign=podval"
+          },
+          {
+            "label": "Бот в Telegram",
+            "href": "https://t.me/X_Rocket_VPN_bot?start=ref-b-2"
+          }
+        ]
+      },
+      {
+        "header": "Официальный Happ",
+        "items": [
+          {
+            "label": "happ.su",
+            "href": "https://www.happ.su/"
+          },
+          {
+            "label": "GitHub разработчика",
+            "href": "https://github.com/Happ-proxy"
+          }
+        ]
+      }
+    ]
   }
 }
